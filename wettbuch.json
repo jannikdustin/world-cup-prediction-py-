@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "id": "e7820b1226edbb1ef1fddce6b20f963d",
+  "liga_key": "americanfootball_nfl",
+  "liga": "NFL",
+  "sport": "Football",
+  "heim": "San Francisco 49ers",
+  "gast": "Philadelphia Eagles",
+  "beginn": "2027-01-03T21:26:00Z",
+  "ausgang": "Philadelphia Eagles",
+  "remis_moeglich": false,
+  "anbieter": "Betano",
+  "quote": 14.0,
+  "steuer": 0.947,
+  "chance": 0.08256880733944955,
+  "value": 0.09469724770642207,
+  "einsatz": 1.93,
+  "gesetzt": "2027-01-02T11:39:01+00:00",
+  "spaetere_chance": null,
+  "status": "offen",
+  "gewinn": null
+ }
+]
